@@ -1,0 +1,3 @@
+id,date,product_id,product_name,qty,total,payment_type,customer_id
+1,2026-12-03,1,Sugar,4,600.0,Cash,
+2,2026-12-04,1,Sugar,1,150.0,Udhaar,1
